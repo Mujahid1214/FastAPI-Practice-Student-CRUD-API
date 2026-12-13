@@ -32,7 +32,7 @@ LangChain_Code/
 ## Installation
 
 ```bash
-git clone https://github.com/Mujahid1214/<your-repo-name>.git
+git clone https://github.com/Mujahid1214/FastAPI-Practice-Student-CRUD-API.git
 cd <your-repo-name>
 
 python -m venv venv
